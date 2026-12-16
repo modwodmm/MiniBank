@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" stylesheets="@stylesheet.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.modwodmm.minibank.WithdrawCtrl">
+   <children>
+      <AnchorPane prefHeight="200.0" prefWidth="200.0" styleClass="header">
+         <children>
+            <Label alignment="CENTER" layoutX="170.0" layoutY="64.0" styleClass="header-label" text="MINIBANK" />
+         </children>
+      </AnchorPane>
+      <TextField fx:id="amountText" layoutX="15.0" layoutY="210.0" />
+      <Text layoutX="15.0" layoutY="200.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Amount" />
+      <Button fx:id="enterButton" layoutX="15.0" layoutY="250.0" mnemonicParsing="false" onAction="#withdraw" text="Enter" />
+      <Button fx:id="returnButton" layoutX="15.0" layoutY="300.0" mnemonicParsing="false" onAction="#returnToDashboard" text="Return" />
+      <Label layoutX="319.0" layoutY="189.0" styleClass="balance-label" text="Balance:" />
+      <Label fx:id="balanceLabel" layoutX="319.0" layoutY="235.0" prefHeight="57.0" prefWidth="268.0" styleClass="amount-label" />
+      <Label fx:id="errorLabel" alignment="CENTER" layoutY="369.0" prefHeight="25.0" prefWidth="600.0" />
+   </children>
+</AnchorPane>

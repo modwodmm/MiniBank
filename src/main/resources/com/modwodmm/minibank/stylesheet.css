@@ -1,0 +1,62 @@
+@font-face {
+    font-family: "Symtext";
+    src: url("fonts/Symtext.ttf");
+}
+@font-face {
+    font-family: "Dogica Pixel";
+    src: url("fonts/dogicapixel.ttf");
+}
+.root{
+    -fx-background-color: #fbf5e9;
+}
+.header{
+    -fx-background-image: url("images/header.png");
+    -fx-pref-width: 600;
+    -fx-pref-height: 128;
+}
+.header-label{
+    -fx-pref-width: 261;
+    -fx-pref-height: 57;
+    -fx-font-size: 36;
+    -fx-font-family: "Symtext";
+    -fx-text-fill: #faedcd;
+}
+.button{
+    -fx-background-image: url("images/button.png");
+    -fx-font-family: "Dogica Pixel";
+    -fx-pref-width: 120;
+    -fx-pref-height: 30;
+    -fx-padding: 0 3 0 3;
+    -fx-effect: dropshadow(gaussian, #E8F8FF, 0, 1.0, 1, 1);
+}
+.button:hover{
+    -fx-opacity: 0.8;
+}
+.button:pressed{
+    -fx-translate-y: 2px;
+}
+Text{
+    -fx-font-family: "Dogica Pixel";
+}
+.balance-label{
+    -fx-font-family: "Symtext";
+    -fx-font-size: 14;
+}
+.amount-label{
+    -fx-font-family: "Symtext";
+    -fx-font-size: 42;
+}
+.table-view .column-header-background .user-column{
+    -fx-background-color: #a41623;
+}
+.table-view .column-header-background .user-column .label{
+    -fx-text-fill: #faedcd;
+    -fx-font-family: "Dogica Pixel";
+}
+.table-view .column-header-background .balance-column{
+    -fx-background-color: #a41623;
+}
+.table-view .column-header-background .balance-column .label{
+    -fx-text-fill: #faedcd;
+    -fx-font-family: "Dogica Pixel";
+}
